@@ -1,0 +1,9 @@
+Citation: Used "https://opensource.org/license/" to learn about each of the licenses.
+
+MIT Chosen: The MIT license broadly implies that there was unrestricted access, as long as this copywrite notice is attached, to the usage of the software in distribution and integration but is not under the provision of requiring warrenties and updating of software as well as the author not being liable for any consequence of the application of the code. I chose this option as it has no liability ties and as this is an academic expression of knowledge, it should be free to use for others with the understanding that it is satisfactory in the implementation of the pagetable.
+
+BSD Consideration: BSD is the same as MIT with the restrictions upon the user that they may not promote the derived work using the name of the author nor license. I decided against this as I have no preference over the derived work's applications and have to liability to the consequences of the produced result.
+
+GPL V3 Consideration: The GNU General Public License requires that those distributing the implmented original/modified code allows others access to the source code as you had as well as the license attached to the code. I chose against using this license as it also required the notification that modified versions must be marked as changed because of liability precautions for future situations.
+
+LGPL V3 Consideration: The GNU Lesser General Public License states that everyone can distribute copies of the code whether within in derived libraries and works made from the code, but may not change then share it under this license. I decided against using this license as it also falls under the same restriction GNU GPL did in for liability precautions as LGPL is all GPL with specfic differencesnoted above.

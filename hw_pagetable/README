@@ -1,0 +1,26 @@
+Config.h configuration:
+
+    Customize config.h by changing LEVELS value to the number of desired page tables which exponentially expands the organizational structure of data. If more data is required to be stored a higher value LEVELS value would promote the storage of larger sets of data, although if there are large gaps, it could cost space used elsewhere. Values between 1 (for smaller sets of data), and 6 (for larger sets). The POBITS value may also be altered to increase the amount of storage available. The POBITS value represents the number of bits allocated to identifying an address of data as well as the length of the page table array. A higher value, more indices, more data. Good values for  POBITS can range between 4 and 18 depending on data requirements. 
+
+Usage:
+
+    The usage allows for allocating space spread across memory so that not all data is stored in a single place that could cause much wasted space. Use case of this program is to compartmentalize data so that if data loss occurs, the entire document or data is not corrupted or lost as well as structuring the data in a way that can be well organized and the allocation of space to use in known. A specific use case of this would be to store a library of literary data or large quantity of important data points for research where missing the entirety of the value stored will not be lost if memory errors occur.
+
+Limitations:
+ 
+    Requirements have been passed so limitations of code are unknown passed expected behavior. I was unable to determine how to deallocate the unused pointer space when a page table was empty so I just deallocate the memory of the data which is problematic because of the immense wasted space potential.
+
+Descriptions:
+    
+     of helper methods can be found in pg.h.
+
+Deallocate: 
+
+    The interface implementation of deallocate would be through the mlpt as the method has been added to the header file.
+
+    To deallocate a specific virtual address in pagetables, the deallocate method would go through a series of level iterations to free pointers corresponding to the pointer. First, the method would take in a parameter of a virtual address to deallocate. Then, the method would create a temporary pointer to keep track of where in memory along the stored space. The PTBR value would be checked to determine whether it is a non-NULL value. If so, return from the function a zero indicating a failure to deallocate, else continue. The temporary pointer will be set the pointer stored with the value of the PTBR. The temporary pointer is then iterated by level across each of the levels, translating the virtual address to physical address as the levels progress. If any PTE value stored at a level in the page table does not have a coressponding value, then the deallocated method returns 0. Once the temporary pointer points to the location of data, the free() method is used to deallocate the memory stored at that location.
+
+    The method then checks to see if any other pointers on the data have values. If no values exist, then the pointer to this array of data is freed and the pointer returns to the layer above by reverse shifting the original virtual to find the pointer location and repeats this pointer deallocation process until a PTE value exists in the pointer array. If values do exist, the method returns 1 indicating a successful deallocation.
+
+Runtime:
+    Because of the added constant boundaries of the number of LEVELS and POBITS, there is a constant runtime of page_allocate and translate as the LEVELS can be set to a value of between 1 and 6, and POBITS 4 and 18 inclusively. The longest runtime being for POBITS = 18 and LEVELS = 6 which runs in constant time.

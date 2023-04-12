@@ -1,0 +1,31 @@
+0.33 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+4.30 average nanoseconds for program: 2 for 10000 cycles with "overhead" subtracted in each cycle
+2494003.95 average nanoseconds for program: 3 for 10000 cycles with "overhead" subtracted in each cycle
+1898.89 average nanoseconds for program: 4 for 10000 cycles with "overhead" subtracted in each cycle
+6592.95 average nanoseconds for program: 5 for 10000 cycles with "overhead" subtracted in each cycle
+
+Handling overhead occasionally blunders.
+0.40 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+18.50 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+-1.60 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+-2.00 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+-0.30 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+0.00 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+2.00 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+-1.00 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+2.40 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+2.20 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+2.80 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+0.50 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+0.10 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+-0.60 average nanoseconds for program: 1 for 10000 cycles with "overhead" subtracted in each cycle
+1.60 average nanoseconds for program: 2 for 10000 cycles with "overhead" subtracted in each cycle
+0.40 average nanoseconds for program: 2 for 10000 cycles with "overhead" subtracted in each cycle
+1.50 average nanoseconds for program: 2 for 10000 cycles with "overhead" subtracted in each cycle
+4.90 average nanoseconds for program: 2 for 10000 cycles with "overhead" subtracted in each cycle
+-1.90 average nanoseconds for program: 2 for 10000 cycles with "overhead" subtracted in each cycle
+6.00 average nanoseconds for program: 2 for 10000 cycles with "overhead" subtracted in each cycle
+3018.30 average nanoseconds for program: 4 for 10000 cycles with "overhead" subtracted in each cycle
+2922.80 average nanoseconds for program: 4 for 10000 cycles with "overhead" subtracted in each cycle
+2906.10 average nanoseconds for program: 4 for 10000 cycles with "overhead" subtracted in each cycle
+3136.40 average nanoseconds for program: 4 for 10000 cycles with "overhead" subtracted in each cycle

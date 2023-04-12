@@ -1,0 +1,17 @@
+int main(int argc, char* argv[]);
+long long quick_dif();
+long double decisions(int decision);
+long double avg(long long v);
+void loop_empty();
+void empty();
+void empty_func();
+void loop_pid();
+void pid_func();
+void loop_system();
+void system_func();
+void loop_sigself();
+void sigself_func(int t_pid);
+static void handler_func(int signum);
+void other();
+static void handler_func2(int signum);
+void loop_sigo();
