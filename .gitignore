@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Compiled artifacts
+*.o
+*.a
+a.out
+*.exe
+# compiled lab executables (no extension)
+hw_warmup/primes
+hw_timings/gettimings
+hw_pagetable/pagetable
